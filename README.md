@@ -55,16 +55,22 @@ The Power BI report contains five analytical pages:
 4. **Sales & Revenue Analysis** – Monthly revenue, order volume, average order value and country performance.
 5. **Business Insights & Recommendations** – Key findings and suggested business actions.
 
- ![Executive Overview](screenshots/executive_overview.png)
+## 🖼️ Dashboard Previews
 
+### 1. Executive Overview
+![Executive Overview](screenshots/executive_overview.png)
+
+### 2. Customer Insights
 ![Customer Insights](screenshots/customer_insights.png)
 
+### 3. Product Performance
 ![Product Performance](screenshots/product_performance.png)
 
+### 4. Sales & Revenue Analysis
 ![Sales & Revenue Analysis](screenshots/sales_revenue_analysis.png)
 
+### 5. Business Insights & Recommendations
 ![Business Insights](screenshots/business_insights.png)
-
 ## 🔍 Key Business Findings
 
 - **Total cleaned revenue:** £10.64 million.
