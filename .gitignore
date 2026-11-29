@@ -1,0 +1,32 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Secrets and environment variables
+.env
+*.env
+!.env.example
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Temporary database exports
+*.dump
+*.bak
+# Retail dataset files
+data/raw/Online Retail.xlsx
+data/processed/*.csv
