@@ -136,16 +136,16 @@ The report contains five pages:
 ![Executive Overview](screenshots/executive_overview.png)
 
 ### 2. Customer Insights
-![Customer Insights](screenshots/customer_insight.png)
+![Customer Insights](screenshots/customer_insights.png)
 
 ### 3. Product Performance
 ![Product Performance](screenshots/product_performance.png)
 
 ### 4. Sales & Revenue Analysis
-![Sales & Revenue Analysis](screenshots/sales%20%26%20revenue%20analysis.png)
+![Sales & Revenue Analysis](screenshots/sales_revenue_analysis.png)
 
 ### 5. Business Insights & Recommendations
-![Business Insights](screenshots/business%20insights%20%26%20ecommendations.png)
+![Business Insights](screenshots/business_insights.png)
 
 
 Charts produced during the Python EDA stage:
