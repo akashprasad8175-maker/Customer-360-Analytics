@@ -131,24 +131,22 @@ The report contains five pages:
 
 ### Dashboard Previews
 
-*(Update the file names below to match the images in your `screenshots/` folder.)*
 
-**1. Executive Overview**
-![Executive Overview](screenshots/executive_overview.png)
+### 1. Executive Overview
+![Executive Overview](screenshots/executive_overview.png.png)
 
-**2. Customer Insights**
-![Customer Insights](screenshots/customer_insights.png)
+### 2. Customer Insights
+![Customer Insights](screenshots/Customer_Insight.png)
 
-**3. Product Performance**
-![Product Performance](screenshots/product_performance.png)
+### 3. Product Performance
+![Product Performance](screenshots/Product_Performance.png)
 
-**4. Sales & Revenue Analysis**
-![Sales & Revenue Analysis](screenshots/sales_revenue_analysis.png)
+### 4. Sales & Revenue Analysis
+![Sales & Revenue Analysis](screenshots/Sales%20%26%20Revenue%20Analysis.png)
 
-**5. Business Insights & Recommendations**
-![Business Insights](screenshots/business_insights.png)
+### 5. Business Insights & Recommendations
+![Business Insights](screenshots/Business%20Insights%20%26%20Recommendations.png)
 
-### Exploratory Analysis Charts
 
 Charts produced during the Python EDA stage:
 
