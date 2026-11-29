@@ -133,7 +133,7 @@ The report contains five pages:
 
 
 ### 1. Executive Overview
-![Executive Overview](screenshots/executive_overview.png.png)
+![Executive Overview](screenshots/executive_overview.png)
 
 ### 2. Customer Insights
 ![Customer Insights](screenshots/Customer_Insight.png)
