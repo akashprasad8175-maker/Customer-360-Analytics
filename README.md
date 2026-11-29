@@ -57,8 +57,6 @@ The Power BI report contains five analytical pages:
 
 ## 🖼️ Dashboard Previews
 
-## 🖼️ Dashboard Previews
-
 ### 1. Executive Overview
 ![Executive Overview](screenshots/executive_overview.png.png)
 
